@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>calsync — Privacy</title>
+<meta name="description" content="Informativa sulla privacy di calsync.">
+<style>
+  :root { --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --accent: #0b57d0; --border: #d0d7de; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --accent: #7cacf8; --border: #30363d; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px; }
+  h1 { margin-top: 0; }
+  h2 { margin-top: 2em; font-size: 1.2em; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); }
+  section[lang="en"] { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Informativa sulla privacy di calsync</h1>
+  <p class="muted">Ultimo aggiornamento: dicembre 2026</p>
+
+  <p>calsync è uno strumento personale e non commerciale, usato esclusivamente dal suo autore sul proprio PC. Questa informativa descrive quali dati tratta e come.</p>
+
+  <h2>Dati di Google a cui accede</h2>
+  <p>Con l'autorizzazione OAuth concessa dall'utente, calsync accede soltanto a:</p>
+  <ul>
+    <li>gli eventi dei calendari Google dell'utente e dei calendari condivisi con lui (data, ora, titolo, indicazione "tutto il giorno", stato);</li>
+    <li>l'elenco dei calendari a cui l'utente ha accesso, per permettergli di scegliere quali sincronizzare.</li>
+  </ul>
+  <p>Crea, modifica e cancella solo gli eventi che ha creato lui stesso nei calendari di proprietà dell'utente. Non accede a Gmail, Drive, contatti o altri dati dell'account Google.</p>
+
+  <h2>Come usa i dati</h2>
+  <p>I dati servono solo a mantenere sincronizzati i calendari dell'utente: gli eventi Google vengono copiati nel calendario Outlook dello stesso utente, e gli impegni Outlook diventano blocchi "occupato" nel suo calendario Google.</p>
+
+  <h2>Dove sono conservati</h2>
+  <p>calsync non ha server. Il token di autorizzazione, un file di stato con gli identificativi tecnici degli eventi sincronizzati e i log restano sul PC dell'utente, nella sua cartella del profilo Windows. Nessun dato viene inviato a terzi o a servizi diversi da Google Calendar e Microsoft Outlook dell'utente.</p>
+
+  <h2>Condivisione</h2>
+  <p>I dati non vengono venduti, condivisi, trasferiti a terzi né usati per pubblicità, profilazione o addestramento di modelli di intelligenza artificiale. L'uso dei dati ricevuti dalle API di Google rispetta le <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, compresi i requisiti di Limited Use.</p>
+
+  <h2>Revoca e cancellazione</h2>
+  <p>L'accesso si può revocare in qualsiasi momento da <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Cancellando la cartella dei dati di calsync dal PC si eliminano token, stato e log.</p>
+
+  <h2>Contatti</h2>
+  <p>Per domande su questa informativa si può aprire una segnalazione nel repository GitHub che ospita questa pagina.</p>
+
+  <section lang="en">
+    <h2>Summary (English)</h2>
+    <p>calsync is a personal, non-commercial tool used only by its author on their own PC. With the user's OAuth consent it reads events from the user's Google calendars and from calendars shared with them, reads the list of those calendars, and creates, updates or deletes only the events it created itself in calendars the user owns. It has no servers: the OAuth token, a state file with technical event identifiers, and logs stay on the user's PC. Data is never sold, shared with third parties, or used for advertising, profiling or AI model training. Use of data received from Google APIs complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+  </section>
+</main>
+</body>
+</html>

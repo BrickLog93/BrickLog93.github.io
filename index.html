@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>calsync</title>
+<meta name="description" content="calsync: strumento personale di sincronizzazione tra Outlook e Google Calendar.">
+<style>
+  :root { --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --accent: #0b57d0; --border: #d0d7de; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --accent: #7cacf8; --border: #30363d; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px; }
+  h1 { margin-top: 0; }
+  h2 { margin-top: 2em; font-size: 1.2em; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); }
+  footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--border); font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>calsync</h1>
+  <p>calsync è uno <strong>strumento personale e non commerciale</strong> che gira su un singolo PC Windows e sincronizza un calendario Outlook con i calendari Google del suo stesso utente. Non è un servizio online, non ha utenti esterni e non è distribuito al pubblico.</p>
+
+  <h2>Cosa fa</h2>
+  <ul>
+    <li><strong>Outlook → Google:</strong> per ogni impegno di lavoro crea nel calendario Google principale dell'utente un blocco "occupato" con un titolo fisso e un colore. Oggetto, descrizione, luogo e partecipanti dell'impegno originale non vengono copiati.</li>
+    <li><strong>Google → Outlook:</strong> copia nel calendario Outlook dell'utente, come appuntamenti privati, gli eventi dei calendari Google a cui l'utente ha accesso, per evitare sovrapposizioni.</li>
+  </ul>
+
+  <h2>Accesso a Google</h2>
+  <p>calsync usa l'API di Google Calendar con un'autorizzazione OAuth concessa dall'utente stesso e limitata agli eventi dei calendari e all'elenco dei calendari. Non accede a Gmail, Drive, contatti o altri dati dell'account.</p>
+
+  <p><a href="privacy.html">Informativa sulla privacy</a></p>
+
+  <footer class="muted" lang="en">
+    calsync is a personal, non-commercial tool that runs on a single Windows PC and keeps the owner's Outlook calendar and Google calendars in sync. It is not an online service and has no external users. <a href="privacy.html">Privacy policy</a>.
+  </footer>
+</main>
+</body>
+</html>
